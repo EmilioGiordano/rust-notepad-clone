@@ -1,0 +1,12 @@
+
+/target/
+
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+Thumbs.db
+Desktop.ini
+.DS_Store
